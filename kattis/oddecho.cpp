@@ -3,19 +3,17 @@
 using namespace std;
 
 int main() {
-    int n;
-    cin >> n;
+    int i;
+    string s;
     
-    string words[n];
+    cin >> i;
     
-    for(int i = 0; i < n; i++) {
-        cin >> words[i];
-    }
-    
-    for(int i = 0; i < n; i++) {
-        cout << words[i] << "\n";
+    for(int j = 0; j < i; j++) {
+        cin >> s;
         
-        i++;
+        if(j % 2 == 0) {
+            cout << s << "\n";
+        }
     }
     
     return 0;
