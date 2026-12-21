@@ -15,8 +15,10 @@ A collection of personal solutions to algorithmic problems, documenting my progr
 | [Bijele](https://open.kattis.com/problems/bijele) | [C++](./kattis/bijele.cpp) |
 | [Building Pyramids](https://open.kattis.com/problems/buildingpyramids) | [C++](./kattis/buildingpyramids.cpp) |
 | [Cetvrta](https://open.kattis.com/problems/cetvrta) | [C++](./kattis/cetvrta.cpp) |
+| [Cinema Crowds](https://open.kattis.com/problems/cinema) | [C++](./kattis/cinema.cpp) |
 | [Digit Swap](https://open.kattis.com/problems/digitswap) | [C++](./kattis/digitswap.cpp) |
 | [Expected Earnings](https://open.kattis.com/problems/expectedearnings) | [C++](./kattis/expectedearnings.cpp) |
+| [Fridge Transport](https://open.kattis.com/problems/kylskapstransport) | [C++](./kattis/kylskapstransport.cpp) |
 | [Grading](https://open.kattis.com/problems/grading) | [C++](./kattis/grading.cpp) |
 | [Hello World!](https://open.kattis.com/problems/hello) | [C++](./kattis/hello.cpp) |
 | [N-sum](https://open.kattis.com/problems/nsum) | [C++](./kattis/nsum.cpp) |
